@@ -40,8 +40,8 @@ package = "naga"
 git = "https://github.com/gfx-rs/wgpu"
 tag = "v25.0.2"
 
-[lib]
-crate-type = ["cdylib", "staticlib"]
+#[lib]
+#crate-type = ["cdylib", "staticlib"]
 
 [features]
 default = ["wgsl", "spirv", "glsl", "dx12", "metal"]
